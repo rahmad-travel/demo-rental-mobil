@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rahmad-travel.github.io/demo-rental-mobil/sitemap.xml
